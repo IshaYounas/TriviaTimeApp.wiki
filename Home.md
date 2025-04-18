@@ -1,4 +1,4 @@
- **# Trivia Time User Guide**
+# Trivia Time User Guide
 
 Welcome to the Trivia Time App! Here's everything you need to know to get started and enjoy the game.
 
