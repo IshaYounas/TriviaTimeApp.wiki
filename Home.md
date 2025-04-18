@@ -18,7 +18,7 @@ Welcome to the Trivia Time App! Here's everything you need to know to get starte
 
 * You can navigate to the About page, start the quiz, or view your results.
 
-###3. Playing the Quiz:
+### 3. Playing the Quiz:
 
 * When you click Start Quiz, you’ll be presented with trivia questions.
 
