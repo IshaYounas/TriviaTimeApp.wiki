@@ -1,10 +1,10 @@
-**# **# Trivia Time User Gide***
+**# ## Trivia Time User Gide**
 
 Welcome to the Trivia Time App! Here's everything you need to know to get started and enjoy the game.
 
 **## Getting Started**
 
-**### 1. Login:**
+**##  1. Login:**
 
 * Open the app and enter your username and age.
 
